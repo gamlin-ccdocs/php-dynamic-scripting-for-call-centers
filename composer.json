@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/dynamic-scripting-for-call-centers",
+    "description": "Dynamic Scripting for Call Centers",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "dynamic",
+        "scripting",
+        "for",
+        "call",
+        "centers"
+    ],
+    "homepage": "https://vicistack.com/blog/dynamic-scripting-for-call-centers/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\DynamicScriptingForCallCenters\\": "src/"
+        }
+    }
+}
